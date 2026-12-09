@@ -1,0 +1,63 @@
+/*FUTURE - Luxury Fashion*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+background-color: #111111;
+color: #ffffff;
+font-family: Arial, sans-serif;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 8%;
+  border-bottom: 1px solid#333333;
+}
+header h1 {
+  font-size: 32px;
+  letter-spacing: 5px;
+  color: #cgag6e;
+}
+nav a{
+  color: #fffff;
+  text-decoration: none;
+  margin-left: 30px;
+  letter-spacing: 2px;
+}
+nav a:hover{
+  color: #cgag6e;
+}
+#home {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+#home h2{
+  font-size: 55px;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+#home p {
+  color: #bbbbbb;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+.btn {
+  bakeground-color: #cgag6e;
+  color: #111111;
+  padding: 15px 35px;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: #fffff;
+}
+  
