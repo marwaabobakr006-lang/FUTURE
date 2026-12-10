@@ -19,7 +19,7 @@ header{
 header h1 {
   font-size: 32px;
   letter-spacing: 5px;
-  color: #cgag6e;
+  color: #c9a96e;
 }
 nav a{
   color: #fffff;
@@ -50,7 +50,7 @@ nav a:hover{
   margin-bottom: 35px;
 }
 .btn {
-  bakeground-color: #cgag6e;
+  bakeground-color: #c9a96e;
   color: #111111;
   padding: 15px 35px;
   text-decoration: none;
